@@ -12,14 +12,6 @@ Beyond technology, I value creativity, teamwork, leadership, and continuous lear
 My goal is to bridge the gap between technology and human creativity through research, innovation, and meaningful contributions to the technology industry.
 
 
-🚀 About Me
-
-🎓 CSE Student
-🌱 Currently Learning Database Management system & Compiler Design
-💻 Interested in Web Development
-📍 Dhaka, Bangladesh
-
-
 
 🛠️ Skills
 
