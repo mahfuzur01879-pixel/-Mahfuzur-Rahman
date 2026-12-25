@@ -1,42 +1,48 @@
-# Hi 👋, I'm Mahfuzur Rahman
+ Hi 👋, I'm Mahfuzur Rahman
 
-### 💻 CSE Student | Full Stack Web Developer
+💻 CSE Student | Full Stack Web Developer
 
-I am a Computer Science & Engineering student from Bangladesh(Daffodil International University). I enjoy building modern web applications and continuously learning new technologies.
+A Computer Science and Engineering student at Daffodil International University with a strong passion for Artificial Intelligence, Software Development, UI/UX Design, and Research.
 
----
+I enjoy exploring emerging technologies, solving real-world problems, and transforming complex ideas into intelligent, meaningful, and user-friendly digital experiences.
+I am continuously strengthening my technical skills in Python, C, Java, Web Development, and AI/ML while exploring innovative solutions through academic and personal projects.
 
-## 🚀 About Me
+Beyond technology, I value creativity, teamwork, leadership, and continuous learning. My involvement in student organizations, including the DIU Quantum Computing Center, has helped me strengthen my collaboration, communication, and leadership skills.
 
-- 🎓 CSE Student
-- 🌱 Currently Learning Database Management system & Compiler Design
-- 💻 Interested in Web Development
-- 📍 Dhaka, Bangladesh
+My goal is to bridge the gap between technology and human creativity through research, innovation, and meaningful contributions to the technology industry.
 
----
 
-## 🛠️ Skills
+🚀 About Me
 
-### Frontend
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
+🎓 CSE Student
+🌱 Currently Learning Database Management system & Compiler Design
+💻 Interested in Web Development
+📍 Dhaka, Bangladesh
 
-### Backend
-- PHP
-- MySQL
 
-### Tools
-- Git
-- GitHub
-- VS Code
-- XAMPP
-- phpMyAdmin
 
----
+🛠️ Skills
 
-## 📂 Projects
+Frontend
+ HTML5
+ CSS3
+ JavaScript
+ Bootstrap
+
+Backend
+ PHP
+ MySQL
+
+Tools
+ Git
+ GitHub
+ VS Code
+ XAMPP
+ phpMyAdmin
+
+
+
+📂 Projects
 
 🛒 Jersey Store Website
 Online jersey shopping website using PHP & MySQL.
@@ -47,6 +53,6 @@ Online jersey shopping website using PHP & MySQL.
 
 ## 📫 Connect with Me
 
-- 📧 Email: mahfuzur01879@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/mahfuzur-rahman-918306322
+📧 Email: mahfuzur01879@gmail.com
+💼 LinkedIn: https://www.linkedin.com/in/mahfuzur-rahman-918306322
 
