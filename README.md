@@ -51,9 +51,10 @@ Google Colab | Kaggle
 - Quantum Computing
 
 ## Featured Projects
-
-Add your best 3-5 projects here
-with their repository links.
+1.
+2.
+3.
+4.
 
 ## Connect With Me
 
