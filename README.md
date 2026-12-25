@@ -1,50 +1,52 @@
- Hi 👋, I'm Mahfuzur Rahman
+# Hi, I'm Mahfuzur Rahman 👋
 
-💻 CSE Student | Full Stack Web Developer
+### CSE Student | AI/ML & Software Developer
 
-A Computer Science and Engineering student at Daffodil International University with a strong passion for Artificial Intelligence, Software Development, UI/UX Design, and Research.
+I am a Computer Science and Engineering student
+at Daffodil International University.
 
-I enjoy exploring emerging technologies, solving real-world problems, and transforming complex ideas into intelligent, meaningful, and user-friendly digital experiences.
-I am continuously strengthening my technical skills in Python, C, Java, Web Development, and AI/ML while exploring innovative solutions through academic and personal projects.
+I am passionate about Artificial Intelligence,
+Machine Learning, Software Development, UI/UX
+Design, and Research.
 
-Beyond technology, I value creativity, teamwork, leadership, and continuous learning. My involvement in student organizations, including the DIU Quantum Computing Center, has helped me strengthen my collaboration, communication, and leadership skills.
+## About Me
 
-My goal is to bridge the gap between technology and human creativity through research, innovation, and meaningful contributions to the technology industry.
+- 🎓 CSE Student at DIU
+- 🤖 Interested in AI & Machine Learning
+- 🔬 Interested in Applied Research
+- 💻 Exploring Software Development
+- 🌱 Always Learning New Technologies
 
+## Technical Skills
 
+**Languages**
+Python | C | Java | PHP | JavaScript
 
-🛠️ Skills
+**Web Development**
+HTML | CSS | Bootstrap | MySQL
 
-Frontend
- HTML5
- CSS3
- JavaScript
- Bootstrap
+**AI & Research**
+Machine Learning | Deep Learning
+Computer Vision | NLP
 
-Backend
- PHP
- MySQL
+**Tools**
+Git | GitHub | Figma | Google Colab | Kaggle
 
-Tools
- Git
- GitHub
- VS Code
- XAMPP
- phpMyAdmin
+## Areas of Interest
 
+- Artificial Intelligence
+- Machine Learning & Deep Learning
+- Federated Learning
+- Computer Vision
+- Software Engineering
+- Quantum Computing
 
+## Featured Projects
 
-📂 Projects
+Add your best 3-5 projects here
+with their repository links.
 
-🛒 Jersey Store Website
-Online jersey shopping website using PHP & MySQL.
-
-🛒 Cricket Academy Management  System  using c
-
-🛒 Car Rental System final OOP Project using java
-
-## 📫 Connect with Me
+## Connect With Me
 
 📧 Email: mahfuzur01879@gmail.com
 💼 LinkedIn: https://www.linkedin.com/in/mahfuzur-rahman-918306322
-
