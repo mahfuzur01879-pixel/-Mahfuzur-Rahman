@@ -17,20 +17,29 @@ Design, and Research.
 - 💻 Exploring Software Development
 - 🌱 Always Learning New Technologies
 
-## Technical Skills
 
-**Languages**
-Python | C | Java | PHP | JavaScript
+## 🛠️ Technical Skills
 
-**Web Development**
-HTML | CSS | Bootstrap | MySQL
+### 💻 Programming Languages
 
-**AI & Research**
+[![Programming](https://skillicons.dev/icons?i=python,c,java,php,js&perline=6)](https://skillicons.dev)
+
+### 🌐 Web Development
+
+[![Web](https://skillicons.dev/icons?i=html,css,bootstrap,mysql&perline=6)](https://skillicons.dev)
+
+### 🤖 AI & Research
+
 Machine Learning | Deep Learning
-Computer Vision | NLP
 
-**Tools**
-Git | GitHub | Figma | Google Colab | Kaggle
+Computer Vision | Natural Language Processing
+
+### 🔧 Tools & Platforms
+
+[![Tools](https://skillicons.dev/icons?i=git,github,figma&perline=6)](https://skillicons.dev)
+
+Google Colab | Kaggle
+
 
 ## Areas of Interest
 
@@ -50,3 +59,5 @@ with their repository links.
 
 📧 Email: mahfuzur01879@gmail.com
 💼 LinkedIn: https://www.linkedin.com/in/mahfuzur-rahman-918306322
+
+⭐ Thank you for visiting my GitHub profile!
